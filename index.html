@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="sl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Črno zlato prekmurske ravnice. · pri PALOji</title>
+    <meta
+      name="description"
+      content="Bučno olje iz domače hiše. Narejeno počasi, v majhnih količinah – za mizo, ki si zasluži več."
+    />
+    <meta name="theme-color" content="#070605" />
+    <link rel="canonical" href="https://example.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="sl_SI" />
+    <meta property="og:site_name" content="pri PALOji" />
+    <meta property="og:title" content="Črno zlato prekmurske ravnice." />
+    <meta
+      property="og:description"
+      content="Bučno olje iz domače hiše. Narejeno počasi, v majhnih količinah – za mizo, ki si zasluži več."
+    />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/assets/og.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch.png" />
+    <link rel="preload" href="images/hero-pour-xl.webp" as="image" type="image/webp" media="(min-width: 800px)" />
+    <link rel="preload" href="images/m/hero-pour.webp" as="image" type="image/webp" media="(max-width: 799px)" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/config.js"></script>
+    <noscript><style>#preloader{display:none}</style></noscript>
+  </head>
+  <body>
+    <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+
+    <div id="preloader" aria-hidden="true">
+      <canvas id="preloader-drop"></canvas>
+      <p class="preloader-mark">pri PALOji</p>
+    </div>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#vsebina" data-bind="brand">pri PALOji</a>
+      <nav class="nav" aria-label="Vsebina">
+        <a href="#izbor">Izdelki</a>
+        <a href="#zgodba">Zgodba</a>
+        <a href="#miza">Recepti</a>
+        <a href="#narocilo">Kontakt</a>
+      </nav>
+      <a class="text-link header-cta" href="#narocilo">Naroči</a>
+    </header>
+
+    <main id="vsebina">
+      <section class="pin-stage hero imagery" id="hero">
+        <div class="stage">
+          <canvas class="stage-canvas" id="pour-canvas"></canvas>
+          <picture>
+            <source media="(min-width: 800px)" srcset="images/hero-pour-xl.webp" type="image/webp" />
+            <source media="(max-width: 799px)" srcset="images/m/hero-pour.webp" type="image/webp" />
+            <source srcset="images/hero-pour.webp" type="image/webp" />
+            <img
+              class="stage-still"
+              src="images/hero-pour.jpg"
+              alt="Temna steklenica bučnega olja pri PALOji se nagiba in zliva olje v keramično skledo."
+              width="1920"
+              height="1080"
+            />
+          </picture>
+          <video
+            class="stage-video"
+            data-src="images/pour-web.mp4"
+            poster="images/hero-pour.webp"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="vignette" aria-hidden="true"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="kicker">Bučno olje · Okus Prekmurja</p>
+          <h1>
+            <span class="line"><span class="line-inner">Črno zlato</span></span>
+            <span class="line"><span class="line-inner">prekmurske ravnice.</span></span>
+          </h1>
+          <p class="lede">Bučno olje iz domače hiše. Narejeno počasi, v majhnih količinah – za mizo, ki si zasluži več.</p>
+          <div class="hero-actions">
+            <a class="text-link" href="#narocilo">Naroči steklenico</a>
+            <a class="text-link" href="#zgodba">Spoznaj zgodbo</a>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#kaplja" aria-label="Naprej">
+          <svg viewBox="0 0 24 48" aria-hidden="true"><path d="M12 2v32M4 26l8 10 8-10" /></svg>
+        </a>
+      </section>
+
+      <section class="pin-stage kaplja imagery" id="kaplja">
+        <div class="stage">
+          <canvas class="stage-canvas" id="drop-canvas"></canvas>
+          <picture>
+            <source media="(max-width: 768px)" srcset="images/m/drop-portrait.webp" type="image/webp" />
+            <source srcset="images/drop-macro.webp" type="image/webp" />
+            <img
+              class="stage-still"
+              src="images/drop-macro.jpg"
+              alt="Kaplja bučnega olja na leseni žlici, ob njej steklenica pri PALOji."
+              width="1280"
+              height="720"
+            />
+          </picture>
+          <video
+            class="stage-video"
+            data-src="images/drop-web.mp4"
+            poster="images/drop-macro.webp"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <canvas class="particles" id="drop-particles" aria-hidden="true"></canvas>
+        </div>
+      </section>
+
+      <section class="story-hero imagery" id="zgodba">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/05.webp" type="image/webp" />
+            <source srcset="images/gallery/05.webp" type="image/webp" />
+            <img class="story-still reveal-img" src="images/gallery/05.jpg" alt="Bučna semena, po njih se cedi temno olje." width="1280" height="720" />
+          </picture>
+        </figure>
+        <blockquote class="pull">Nastane olje, temno kot noč, z zelenim odsevom v svetlobi in globokim, oreščkastim okusom, ki ostane v spominu.</blockquote>
+      </section>
+
+      <section class="essay">
+        <div class="essay-inner">
+          <p class="kicker">Pri PALOji</p>
+          <h2 class="rise"><span>Ime, ki pomeni dom.</span></h2>
+          <p class="hairline" aria-hidden="true"></p>
+          <p>V Prekmurju hiše ne kličemo po številkah, ampak po ljudeh. »Pri PALOji« je ena takih hiš – in to olje je njen podpis.</p>
+          <p>Jeseni, ko se megla spusti nad ravnico, buče na njivi dozorijo. Semena očistimo, posušimo in jih počasi pražimo, dokler kuhinja ne zadiši po oreških in toplem kruhu. Šele takrat gredo pod stiskalnico.</p>
+          <p>Nastane olje, temno kot noč, z zelenim odsevom v svetlobi in globokim, oreščkastim okusom, ki ostane v spominu. Olja nikoli ni veliko. Dobrih stvari pač ni.</p>
+        </div>
+      </section>
+
+      <figure class="ribbon imagery">
+        <picture><source media="(max-width: 768px)" srcset="images/m/03-ribbon.webp" type="image/webp" /><source srcset="images/gallery/03.webp" type="image/webp" /><img class="reveal-img" src="images/gallery/03.jpg" alt="" width="1280" height="720" /></picture>
+      </figure>
+
+      <section class="value" id="vrednote">
+        <article>
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 32h36M8 32c3-9 8-14 16-14s13 5 16 14" /></svg>
+          <h3 class="rise"><span>Domača njiva</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p>Buče rastejo na prekmurski zemlji, ki jo poznamo po imenu.</p>
+        </article>
+      </section>
+      <figure class="scene imagery">
+        <picture>
+          <source media="(max-width: 799px)" srcset="images/m/jutro-na-ravnici.webp" type="image/webp" />
+          <source srcset="images/jutro-na-ravnici.webp" type="image/webp" />
+          <img class="reveal-img" src="images/jutro-na-ravnici.jpg" alt="Jutro na prekmurski ravnici: bučno olje pri PALOji med bučami v jutranji megli." width="1280" height="720" loading="lazy" />
+        </picture>
+      </figure>
+      <section class="value">
+        <article>
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="12" /><path d="M24 16v8l6 3" /></svg>
+          <h3 class="rise"><span>Počasna izdelava</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p>Praženje in stiskanje brez naglice, v majhnih serijah.</p>
+        </article>
+      </section>
+      <section class="value">
+        <article>
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M16 10h16M18 10c0 8 6 10 6 14s-6 6-6 14M30 10c0 8-6 10-6 14s6 6 6 14M16 38h16" /></svg>
+          <h3 class="rise"><span>Omejene količine</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p>Ko je letine konec, je konec tudi olja. Do naslednje jeseni.</p>
+        </article>
+      </section>
+
+      <section class="object-bleed imagery" id="izbor">
+        <figure>
+          <picture>
+            <source media="(max-width: 768px)" srcset="images/m/06-portrait.webp" type="image/webp" />
+            <source srcset="images/gallery/06.webp" type="image/webp" />
+            <img class="reveal-img" src="images/gallery/06.jpg" alt="Tri steklenice darilne linije pri PALOji z zlatimi pokrovčki." width="1920" height="1080" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <p class="kicker">Izbor</p>
+          <h2 class="rise"><span>Dve liniji, en okus.</span></h2>
+        </div>
+      </section>
+
+      <section class="verse">
+        <div>
+          <p class="kicker">Darilna linija</p>
+          <p class="verse-line">Temno steklo in zlat pokrovček. Za praznike, za gostitelje, za ljudi, ki jim želite pokazati, da vam je mar.</p>
+        </div>
+      </section>
+
+      <article class="object">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/glass-s.webp" type="image/webp" />
+            <source srcset="images/glass-s.webp" type="image/webp" />
+            <img class="reveal-img" src="images/glass-s.jpg" alt="Mala steklenica bučnega olja pri PALOji z zlatim pokrovčkom." width="820" height="1010" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h3 class="rise"><span data-product="glass-s" data-field="name">Steklenica – mala</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="meta"><span data-product="glass-s" data-field="volume">250 ml</span><span data-product="glass-s" data-field="price">7 €</span></p>
+          <a class="text-link" href="#narocilo" data-choose="glass-s">Dodaj v košarico</a>
+        </div>
+      </article>
+
+      <article class="object">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/glass-m.webp" type="image/webp" />
+            <source srcset="images/glass-m.webp" type="image/webp" />
+            <img class="reveal-img" src="images/glass-m.jpg" alt="Steklenica bučnega olja pri PALOji z zlatim pokrovčkom." width="810" height="1080" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h3 class="rise"><span data-product="glass-m" data-field="name">Steklenica – srednja</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="meta"><span data-product="glass-m" data-field="volume">500 ml</span><span data-product="glass-m" data-field="price">12 €</span></p>
+          <a class="text-link" href="#narocilo" data-choose="glass-m">Dodaj v košarico</a>
+        </div>
+      </article>
+
+      <article class="object">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/glass-l.webp" type="image/webp" />
+            <source srcset="images/glass-l.webp" type="image/webp" />
+            <img class="reveal-img" src="images/glass-l.jpg" alt="Velika steklenica bučnega olja pri PALOji z zlatim pokrovčkom." width="460" height="1080" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h3 class="rise"><span data-product="glass-l" data-field="name">Steklenica – velika</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="meta"><span data-product="glass-l" data-field="volume">750 ml</span><span data-product="glass-l" data-field="price">18 €</span></p>
+          <a class="text-link" href="#narocilo" data-choose="glass-l">Dodaj v košarico</a>
+        </div>
+      </article>
+
+      <section class="object-bleed imagery bleed-pet">
+        <figure>
+          <picture>
+            <source media="(max-width: 768px)" srcset="images/m/07-portrait.webp" type="image/webp" />
+            <source srcset="images/gallery/07.webp" type="image/webp" />
+            <img class="reveal-img" src="images/gallery/07.jpg" alt="Dve plastenki bučnega olja pri PALOji z zelenima pokrovčkoma." width="1920" height="1080" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <p class="kicker">Domača kuhinja</p>
+          <p class="verse-line">Praktična plastenka za vsak dan. Isto olje, za tiste, ki ga porabijo hitro.</p>
+        </div>
+      </section>
+
+      <article class="object">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/bottle-pet.webp" type="image/webp" />
+            <source srcset="images/bottle-pet.webp" type="image/webp" />
+            <img class="reveal-img" src="images/bottle-pet.jpg" alt="Plastenka bučnega olja pri PALOji z zelenim pokrovčkom." width="864" height="1152" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h3 class="rise"><span data-product="pet-s" data-field="name">Plastenka – mala</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="meta"><span data-product="pet-s" data-field="volume">500 ml</span><span data-product="pet-s" data-field="price">10 €</span></p>
+          <a class="text-link" href="#narocilo" data-choose="pet-s">Dodaj v košarico</a>
+        </div>
+      </article>
+
+      <article class="object object-tall">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/bottle-pet.webp" type="image/webp" />
+            <source srcset="images/bottle-pet.webp" type="image/webp" />
+            <img class="reveal-img" src="images/bottle-pet.jpg" alt="Velika plastenka bučnega olja pri PALOji z zelenim pokrovčkom." width="864" height="1152" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h3 class="rise"><span data-product="pet-l" data-field="name">Plastenka – velika</span></h3>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="meta"><span data-product="pet-l" data-field="volume">1 l</span><span data-product="pet-l" data-field="price">20 €</span></p>
+          <a class="text-link" href="#narocilo" data-choose="pet-l">Dodaj v košarico</a>
+        </div>
+      </article>
+
+      <section class="plate-split imagery imagery-light" id="miza">
+        <picture><source media="(max-width: 799px)" srcset="images/m/04.webp" type="image/webp" /><source srcset="images/gallery/04.webp" type="image/webp" /><img src="images/gallery/04.jpg" alt="Zelena solata z bučnimi semeni in temnim oljem." width="1280" height="720" /></picture>
+        <div class="plate-copy">
+          <h2 class="rise"><span>Nekaj kapljic je dovolj.</span></h2>
+        </div>
+      </section>
+      <section class="verse">
+        <p class="verse-line">Na svežo zeleno solato z jabolčnim kisom.</p>
+      </section>
+      <section class="plate-split imagery imagery-light">
+        <picture><source media="(max-width: 799px)" srcset="images/m/09.webp" type="image/webp" /><source srcset="images/gallery/09.webp" type="image/webp" /><img src="images/gallery/09.jpg" alt="Krompirjeva juha z bučnim oljem in semeni." width="1280" height="720" /></picture>
+        <div class="plate-copy">
+          <p class="verse-line">Na topel krompir, fižol ali jajčke.</p>
+        </div>
+      </section>
+      <section class="verse">
+        <p class="verse-line">Na vanilijev sladoled – če želite presenetiti.</p>
+      </section>
+      <section class="verse">
+        <p class="verse-line">Olja ne segrevajte; najboljše je hladno, na konču.</p>
+      </section>
+      <figure class="scene imagery">
+        <picture>
+          <source media="(max-width: 799px)" srcset="images/m/domaca-kuhinja.webp" type="image/webp" />
+          <source srcset="images/domaca-kuhinja.webp" type="image/webp" />
+          <img class="reveal-img" src="images/domaca-kuhinja.jpg" alt="Domača kuhinja: temno bučno olje pri PALOji se v tanki curek preliva v bučno juho." width="1280" height="720" loading="lazy" />
+        </picture>
+      </figure>
+
+      <article class="object imagery" id="darilo">
+        <figure>
+          <picture>
+            <source media="(max-width: 799px)" srcset="images/m/glass-m.webp" type="image/webp" />
+            <source srcset="images/glass-m.webp" type="image/webp" />
+            <img class="reveal-img" src="images/glass-m.jpg" alt="Steklenica pri PALOji z zlatim pokrovčkom." width="810" height="1080" />
+          </picture>
+        </figure>
+        <div class="object-copy">
+          <h2 class="rise"><span>Darilo, ki ostane na mizi.</span></h2>
+          <p class="hairline" aria-hidden="true"></p>
+          <p class="lede">Steklenica »pri PALOji« ni še eno darilo, ki ga pospraviš v omaro. Odpre se že pri prvi nedeljski solati – in vsakič znova spomni, od koga je.</p>
+          <a class="text-link" href="#narocilo" data-choose="glass-l">Izberi darilo</a>
+        </div>
+      </article>
+
+      <figure class="gift-trio imagery">
+        <picture>
+          <source media="(max-width: 768px)" srcset="images/m/06-portrait.webp" type="image/webp" />
+          <source srcset="images/gift-trio.webp" type="image/webp" />
+          <img src="images/gift-trio.jpg" alt="Tri steklenice darilne linije pri PALOji z zlatimi pokrovčki." width="760" height="720" />
+        </picture>
+      </figure>
+
+      <figure class="scene imagery">
+        <picture>
+          <source media="(max-width: 799px)" srcset="images/m/linija-pet.webp" type="image/webp" />
+          <source srcset="images/linija-pet.webp" type="image/webp" />
+          <img class="reveal-img" src="images/linija-pet.jpg" alt="Vseh pet steklenic pri PALOji: tri steklene z zlatimi pokrovčki in dve plastenki." width="1280" height="720" loading="lazy" />
+        </picture>
+      </figure>
+
+      <section class="order-chapter" id="narocilo">
+        <div class="wrap order-layout">
+          <div>
+            <h2>Naročite svojo steklenico.</h2>
+            <div class="rule" aria-hidden="true"><span></span></div>
+            <p>Izpolnite obrazec, poklicali vas bomo in se dogovorili za dostavo.</p>
+          </div>
+          <form class="order" id="order-form" novalidate>
+            <div class="field">
+              <label for="ime">Ime</label>
+              <input id="ime" name="ime" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon</label>
+              <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required />
+            </div>
+            <div class="field">
+              <label for="naslov">Naslov</label>
+              <input id="naslov" name="naslov" type="text" autocomplete="street-address" required />
+            </div>
+            <fieldset class="field">
+              <legend>Izdelek</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="izdelek" value="glass-s" checked /> <span data-product="glass-s" data-field="name">Steklenica – mala</span> <span data-product="glass-s" data-field="volume">250 ml</span> <span data-product="glass-s" data-field="price">7 €</span></label>
+                <label class="choice"><input type="radio" name="izdelek" value="glass-m" /> <span data-product="glass-m" data-field="name">Steklenica – srednja</span> <span data-product="glass-m" data-field="volume">500 ml</span> <span data-product="glass-m" data-field="price">12 €</span></label>
+                <label class="choice"><input type="radio" name="izdelek" value="glass-l" /> <span data-product="glass-l" data-field="name">Steklenica – velika</span> <span data-product="glass-l" data-field="volume">750 ml</span> <span data-product="glass-l" data-field="price">18 €</span></label>
+                <label class="choice"><input type="radio" name="izdelek" value="pet-s" /> <span data-product="pet-s" data-field="name">Plastenka – mala</span> <span data-product="pet-s" data-field="volume">500 ml</span> <span data-product="pet-s" data-field="price">10 €</span></label>
+                <label class="choice"><input type="radio" name="izdelek" value="pet-l" /> <span data-product="pet-l" data-field="name">Plastenka – velika</span> <span data-product="pet-l" data-field="volume">1 l</span> <span data-product="pet-l" data-field="price">20 €</span></label>
+              </div>
+            </fieldset>
+            <div class="field field-narrow">
+              <label for="kolicina">Količina</label>
+              <input id="kolicina" name="kolicina" type="number" min="1" max="24" value="1" inputmode="numeric" required />
+            </div>
+            <div class="summary" aria-live="polite">
+              <p><span id="sum-qty">1</span> × <span id="sum-label">Steklenica – mala</span></p>
+              <dl>
+                <div><dt>Izdelki</dt><dd id="sum-goods">7 €</dd></div>
+                <div><dt>Dostava</dt><dd id="sum-delivery">__ €</dd></div>
+                <div class="sum-total"><dt>Skupaj</dt><dd id="sum-total">7 €</dd></div>
+              </dl>
+            </div>
+            <button class="text-link" type="submit" id="oddaj">Naroči steklenico</button>
+            <div class="order-ready" id="order-ready" hidden tabindex="-1">
+              <textarea id="order-text" readonly rows="8"></textarea>
+              <button class="text-link" type="button" id="copy-order">Kopiraj</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="faq-chapter" id="vprasanja">
+        <div class="narrow">
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Kako shranjujem olje?</summary>
+              <div class="faq-body"><p>Na temnem in hladnem, dobro zaprto. Po odprtju ga porabite v nekaj mesecih, ko je okus najbogatejši.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Kako poteka dostava?</summary>
+              <div class="faq-body"><p>[PLACEHOLDER]</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Kako plačam?</summary>
+              <div class="faq-body"><p>[PLACEHOLDER]</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><span data-bind="brand">pri PALOji</span> · Bučno olje · Okus Prekmurja</p>
+      <p class="footer-contact">
+        <a data-bind="phone" href="tel:+38600000000">+386 00 000 000</a>
+        <a data-bind="email" href="mailto:narocila@example.com">narocila@example.com</a>
+        <span data-bind="address">Ulica 1, 0000 Kraj</span>
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/experience.js"></script>
+  <script>setTimeout(function(){var e=document.getElementById("preloader");document.body.classList.add("is-ready");if(e){e.classList.add("is-done");setTimeout(function(){e.remove()},720);}},4000);</script>
+  </body>
+</html>
